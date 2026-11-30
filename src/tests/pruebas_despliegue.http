@@ -1,0 +1,49 @@
+POST https://api-2026-2-652-deployment.vercel.app/marcas
+Content-Type: application/json
+
+{
+  "nombre": "Chevrolet",
+  "pais": "Estados Unidos"
+}
+
+###
+POST https://api-2026-2-652-deployment.vercel.app/marcas
+Content-Type: application/json
+
+{
+  "nombre": "Mazda",
+  "pais": "Japon"
+}
+
+###
+POST https://api-2026-2-652-deployment.vercel.app/marcas
+Content-Type: application/json
+
+{
+  "nombre": "Mitsubishi",
+  "pais": "Japon"
+}
+
+###
+
+POST https://api-2026-2-652-deployment.vercel.app/modelos
+Content-Type: application/json
+
+{
+  "nombre": "Lancer",
+  "marcaId": 3
+}
+
+###
+
+POST https://api-2026-2-652-deployment.vercel.app/modelos
+Content-Type: application/json
+
+{
+  "nombre": "Camaro",
+  "marcaId": 1
+}
+
+###
+
+GET https://api-2026-2-652-deployment.vercel.app/modelos
